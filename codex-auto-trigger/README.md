@@ -4,7 +4,7 @@
 
 ## 복사해서 Codex에 설치 요청
 
-[부트스트랩 맨 아래 설치 프롬프트](https://github.com/Dollars-Archive/Dollars-Archive-kr-localization-archive/blob/main/CODEX-LOCALIZATION-BOOTSTRAP.md#다른-사용자용-설치시작)를 복사해 붙인다. Windows용 설치기이며, 작업 루트는 본인 경로로 설정한다. 일반 GPT와 Windows 외 환경은 같은 문서의 설치 없이 시작하는 프롬프트를 사용한다.
+[부트스트랩 맨 아래 설치 프롬프트](https://github.com/Dollars-Archive/Dollars-Archive-kr-localization-archive/blob/main/LOCALIZATION-BOOTSTRAP.md#시작-프롬프트)를 복사해 붙인다. Windows용 설치기이며, 작업 루트는 본인 경로로 설정한다. 일반 GPT와 Windows 외 환경은 같은 문서의 설치 없이 시작하는 프롬프트를 사용한다.
 
 ## 한 번만 설치
 

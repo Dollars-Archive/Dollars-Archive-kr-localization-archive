@@ -12,16 +12,10 @@ const docs = [
     description: 'GPT가 GitHub 파일·Release를 안전하게 수정하고 검증하는 운영 절차.',
   },
   {
-    group: 'GPT LEAD',
-    title: '한글화 프로젝트 · GPT 선임',
-    file: 'CODEX-LOCALIZATION-BOOTSTRAP.md',
-    description: 'GPT·Codex가 프로젝트를 관리하고 Claude와 분석·검토를 주고받는 작업 순서.',
-  },
-  {
-    group: 'CLAUDE LEAD',
-    title: '한글화 프로젝트 · Claude 선임',
-    file: 'CLAUDE-LOCALIZATION-BOOTSTRAP.md',
-    description: 'Claude가 진행 관리·구현을 맡고 Codex에 테스트 ROM·패처 제작을 의뢰하는 작업 순서.',
+    group: 'LOCALIZATION',
+    title: '한글패치 공통 부트스트랩',
+    file: 'LOCALIZATION-BOOTSTRAP.md',
+    description: '프로젝트 준비·용어집·번역·이미지·영상 자막·최종 패쳐까지 이어지는 공통 12단계.',
   },
   {
     group: 'PROJECT / WORKLOG',
@@ -55,7 +49,7 @@ function viewerUrl(file) {
 
 function renderIndex() {
   const sections = [
-    { id: 'doc-grid', files: ['CODEX-LOCALIZATION-BOOTSTRAP.md', 'CLAUDE-LOCALIZATION-BOOTSTRAP.md'] },
+    { id: 'doc-grid', files: ['LOCALIZATION-BOOTSTRAP.md'] },
     { id: 'operations-grid', files: ['workflow/PUBLIC-WORKLOG-STANDARD.md', 'workflow/CODEX-CLAUDE-TEAM-RECOVERY.md'] },
     { id: 'github-grid', files: ['GPT-GITHUB-OPERATIONS.md', 'workflow/GITHUB-PAGES-INSTALL-GUIDE-STANDARD.md'] },
     { id: 'platform-grid', files: ['switch/SWITCH-KOREAN-LOCALIZATION-GUIDE.md'] },
@@ -159,7 +153,12 @@ function addCopyButtons(root) {
 
 async function renderDoc() {
   const params = new URLSearchParams(location.search);
-  const file = sanitizeMarkdownPath(params.get('file'));
+  let file = sanitizeMarkdownPath(params.get('file'));
+  if (['CODEX-LOCALIZATION-BOOTSTRAP.md', 'CLAUDE-LOCALIZATION-BOOTSTRAP.md'].includes(file)) {
+    file = 'LOCALIZATION-BOOTSTRAP.md';
+    params.set('file', file);
+    history.replaceState(null, '', `${location.pathname}?${params}${location.hash}`);
+  }
   const reader = document.getElementById('reader');
   const status = document.getElementById('status');
   const rawLink = document.getElementById('raw-link');

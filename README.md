@@ -14,7 +14,7 @@
 
 ## 문서 목록
 
-웹 대문은 **한글화 프로젝트**(GPT 선임·Claude 선임), **작업 기록·협업**(공개 작업일지·Codex ↔ Claude 연결), **GitHub 운영**(GitHub 작업·Pages 설치 가이드), **기종별 기술 문서**(Nintendo Switch) 순서로 표시합니다. **문서 카드는 PC에서 항상 2열, 모바일에서 1열**로 구성하며 3열 배치는 사용하지 않습니다. 문서를 추가할 때도 이 배치 규칙을 유지합니다.
+웹 대문은 **한글화 프로젝트**(공통 부트스트랩), **작업 기록·협업**(공개 작업일지·Codex ↔ Claude 연결), **GitHub 운영**(GitHub 작업·Pages 설치 가이드), **기종별 기술 문서**(Nintendo Switch) 순서로 표시합니다. **문서 카드는 PC에서 항상 2열, 모바일에서 1열**로 구성하며 3열 배치는 사용하지 않습니다. 문서를 추가할 때도 이 배치 규칙을 유지합니다.
 
 대문 스크립트·스타일을 수정할 때는 `docs/index.html`과 `docs/doc.html`의 자산 URL에 붙인 `v=` 값을 함께 갱신합니다. 이전 스크립트 캐시가 새 HTML에 적용되어 카드 구성이 섞이는 것을 방지합니다.
 
@@ -25,20 +25,13 @@
   - README·파일 수정 검증
   - 직접 Release 수정 액션이 없을 때 GitHub Actions + REST API를 사용하는 일회용 우회 방식
 
-### Codex 한글화 프로젝트 운영
+### 한글패치 공통 부트스트랩
 
-- [Codex 한글화 프로젝트 부트스트랩](https://dollars-archive.github.io/Dollars-Archive-kr-localization-archive/doc.html?file=CODEX-LOCALIZATION-BOOTSTRAP.md)
-  - Codex·GPT 공통 12단계, 진행상태 기록과 사용자 실기 확인
-  - 1차 용어 선확정 → 2차 원문 본번역 → 3차 독립 검수 → 4차 줄바꿈·공란·일본어 잔존 확인 (2·3·4차 최대 500논리행)
-  - [Google Drive 공통 양식](templates/drive-review/README.md): 전체 지시문과 빈 CSV
+- [한글패치 공통 부트스트랩](https://dollars-archive.github.io/Dollars-Archive-kr-localization-archive/doc.html?file=LOCALIZATION-BOOTSTRAP.md)
+  - 준비·추출·전체 원장·용어집 확정·번역·출력 검수·이미지·영상 자막·최종 패쳐의 12단계
+  - 확정 용어집 준수, 변경 시 사용자 확인, 어절 단위 줄바꿈과 공란·일본어 잔존·누락 확인
   - [프로젝트 공통 지시문](templates/PROJECT-INSTRUCTIONS.md) / [진행상태 양식](templates/진행상태.template.md)
-
-### Claude 담당자 방식의 한글화 프로젝트
-
-- [Claude 한글화 프로젝트 부트스트랩](https://dollars-archive.github.io/Dollars-Archive-kr-localization-archive/doc.html?file=CLAUDE-LOCALIZATION-BOOTSTRAP.md)
-  - Claude가 진행 관리·실제 구현을 맡고 Codex에 테스트 ROM·패처 제작을 의뢰
-  - Google Drive의 1차 용어 선확정·2차 본번역·3차 독립 검수·4차 출력 검수와 기존 실기 확인 순서 유지
-  - 선택한 프로젝트에서만 적용, 기존 Codex 운영 방식과 자동 전환 없음
+  - 기존 Codex·Claude 부트스트랩 주소는 공통 문서로 연결
 
 ### 공개 작업일지
 
